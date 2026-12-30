@@ -8,9 +8,6 @@ An idea gets in if it is useful often, saves time, and adds no button that is al
 2. Live the first launch on a Windows without Node.js nor agent: it was only tried with a simulated one.
 3. Sign the installer: Windows warns about it.
 
-## On the day it is public
-- On GitHub: private reports of flaws (`SECURITY.md` leads to them), alerts on the libraries, `docs/social.png` as the picture of the page.
-
 ## Known, not done
 - Uninstalling with "delete the data" also removes the separate copies of projects, and leaves the keys in the vault of Windows.
 - Git that hangs in a hook while a lost copy is made again cannot be stopped. Stopping it halfway would leave a copy without all its files.
@@ -24,7 +21,7 @@ An idea gets in if it is useful often, saves time, and adds no button that is al
 
 ## Not tried yet
 Dictation with a real voice, messages in the queue with OpenCode, MCP servers with a real account, the agents of the ACP registry other
-than Antigravity and Qwen Code, a real installation of an agent at a click, and a version of the adapter of Claude that does not start.
+than Antigravity and Qwen Code, and a version of the adapter of Claude that does not start.
 
 ## Waiting for others
 - The gauge of Claude shows the window of the model (1M), but Claude Code can sum up much sooner:

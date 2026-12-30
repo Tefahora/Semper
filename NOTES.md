@@ -159,7 +159,7 @@ A decision that changes is corrected here, in its place. What is left to do is i
 - The page of an agent: where its models come from, how a conversation begins, the other settings folded. What is chosen is saved at once.
   The command and the variables are folded apart, last, and are never called a key: a key goes with the providers. They wait for a button, as half of
   one starts nothing.
-- Nunc, our own agent, is a program apart: it is in no registry yet, so it has a file, and a logo of ours. It keeps the keys itself.
+- Nunc, our own agent, is a program apart: it is in no registry yet, so it has a file, with the line that installs it, and a logo of ours. It keeps the keys itself.
 - Installing: a terminal runs the command that is written beside the button. It is a `cmd`: PowerShell refuses the npm of a new Windows, which is a
   script. Windows tells the new places of `PATH` only to what starts after: `installers.rs` reads them again in the registry of Windows.
 - Conversations from outside SEMPER (`elsewhere.rs`): listed by the agent, told again (`session/load`), then kept like the others.

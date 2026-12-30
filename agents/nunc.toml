@@ -3,6 +3,8 @@ brand = "nunc"
 command = "nunc"
 # Where it goes when it is not in the path.
 elsewhere = ["${USERPROFILE}/.nunc/bin/nunc.exe"]
+install = 'powershell -c "irm https://github.com/Tefahora/Nunc/releases/latest/download/install.ps1 | iex"'
+site = "https://github.com/Tefahora/Nunc"
 
 # The user pays by use, with a key of their own.
 tells_cost = true
