@@ -4,7 +4,7 @@
     {
       "id": "amp-acp",
       "name": "Amp",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "description": "ACP wrapper for Amp - the frontier coding agent",
       "repository": "https://github.com/tao12345666333/amp-acp",
       "authors": [
@@ -16,29 +16,29 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.14.0/amp-acp-darwin-aarch64.tar.gz",
+            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.15.0/amp-acp-darwin-aarch64.tar.gz",
             "cmd": "./amp-acp",
-            "sha256": "4401ce379163ba45b05cd36dd83bfd74d9886980dd2b1cacfd2e00663c0bdbb6"
+            "sha256": "460fc90cace04f85fc6b620babc5ac20c2d273c4b545076eca2b62e9b4806db6"
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.14.0/amp-acp-darwin-x86_64.tar.gz",
+            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.15.0/amp-acp-darwin-x86_64.tar.gz",
             "cmd": "./amp-acp",
-            "sha256": "87112a66a5418abf336e3aaf11bfd1c2a0182393c5b54cae704a5eb001af450d"
+            "sha256": "39abb836b8be5c9c19d122f488a8df6df7f7e8482b2358386431c85fe425ae8e"
           },
           "linux-aarch64": {
-            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.14.0/amp-acp-linux-aarch64.tar.gz",
+            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.15.0/amp-acp-linux-aarch64.tar.gz",
             "cmd": "./amp-acp",
-            "sha256": "2ba36221b8bf98dea44f84efa5e3ad5f533f288cad2c0db4d64adec4771fbc5c"
+            "sha256": "2ac50d581d5a4121fa95c09854081ae53eb06bfe9b47af7626f4c9724fd0e1ee"
           },
           "linux-x86_64": {
-            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.14.0/amp-acp-linux-x86_64.tar.gz",
+            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.15.0/amp-acp-linux-x86_64.tar.gz",
             "cmd": "./amp-acp",
-            "sha256": "79b822653f718efcba0a32cc9facf2711164b920366b4b42829a2d0dc0077353"
+            "sha256": "0b5bd5aea720316235e3482edce4f4bef4c574bd019db26b69767bc2664f7763"
           },
           "windows-x86_64": {
-            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.14.0/amp-acp-windows-x86_64.zip",
+            "archive": "https://github.com/tao12345666333/amp-acp/releases/download/v0.15.0/amp-acp-windows-x86_64.zip",
             "cmd": "amp-acp.exe",
-            "sha256": "7a7c3b058ab9744bd1575afad91ad9bac9865062f69efa8bf1154e2a685481fe"
+            "sha256": "c6f50491706e66234dfec5d8595cb975d00dc38b8a1ede4864b7c402df6e1f29"
           }
         }
       }
@@ -1170,7 +1170,7 @@
     {
       "id": "kimchi",
       "name": "Kimchi",
-      "version": "1.71.0",
+      "version": "1.71.1",
       "description": "Coding agent powered by multi-model orchestration",
       "repository": "https://github.com/getkimchi/kimchi",
       "website": "https://kimchi.dev",
@@ -1182,8 +1182,8 @@
       "distribution": {
         "binary": {
           "darwin-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_darwin_arm64.tar.gz",
-            "sha256": "106cbd604a63d1ee2d19974174f7228c99d88437691fe6fa9582f8d6afc2ca28",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.1/kimchi_darwin_arm64.tar.gz",
+            "sha256": "5e54727b4910005452bddf3e27287340b81305c07b07836a8f788d2e945bf917",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1191,8 +1191,8 @@
             ]
           },
           "darwin-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_darwin_amd64.tar.gz",
-            "sha256": "93b88775f0057de1f8161181ac4aa2a58576afbbd64f4ae8c500830df4695e75",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.1/kimchi_darwin_amd64.tar.gz",
+            "sha256": "4315871706984f98e42ae9bc21306f463b1f8592ac88675beb7b6d986ba6564c",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1200,8 +1200,8 @@
             ]
           },
           "linux-aarch64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_linux_arm64.tar.gz",
-            "sha256": "d4d9dcbf3aae93dacab4268af758a4ca45a8912e67dc9fbd06bfdae240a36202",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.1/kimchi_linux_arm64.tar.gz",
+            "sha256": "d7b1066bb44b9f776fcf7b6b9085f16c63bf40cf2de07144b360bdbef4466c1e",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1209,8 +1209,8 @@
             ]
           },
           "linux-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_linux_amd64.tar.gz",
-            "sha256": "1a8f2bf42010e1adaa7c9f0287704edcd1462e518150965093fabcde93458e31",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.1/kimchi_linux_amd64.tar.gz",
+            "sha256": "5b2a1729823f92851c962903e146457c9ab2cc13eb06578f2d872c67ffe41571",
             "cmd": "./bin/kimchi",
             "args": [
               "--mode",
@@ -1218,8 +1218,8 @@
             ]
           },
           "windows-x86_64": {
-            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_windows_amd64.zip",
-            "sha256": "8d8a28309d8856cd12cf843a82eede09b1a14661a9184c010717f3d778e7e775",
+            "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.1/kimchi_windows_amd64.zip",
+            "sha256": "0d8b686837b2614faf7e8ed63e5308b728a1a20aed1f3be489a12a3602688e22",
             "cmd": "./bin/kimchi.exe",
             "args": [
               "--mode",
@@ -1291,7 +1291,7 @@
     {
       "id": "kimi-code",
       "name": "Kimi Code",
-      "version": "2.11.1",
+      "version": "2.12.0",
       "description": "Moonshot AI's next-gen coding agent",
       "repository": "https://github.com/MoonshotAI/kimi-code",
       "website": "https://moonshotai.github.io/kimi-code/",
@@ -1302,7 +1302,7 @@
       "license_url": "https://github.com/MoonshotAI/kimi-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@moonshot-ai/kimi-code@2.11.1",
+          "package": "@moonshot-ai/kimi-code@2.12.0",
           "args": [
             "acp"
           ]
@@ -1822,7 +1822,7 @@
     {
       "id": "qoder",
       "name": "Qoder CLI",
-      "version": "1.2.7",
+      "version": "1.2.8",
       "description": "AI coding assistant with agentic capabilities",
       "website": "https://qoder.com",
       "authors": [
@@ -1833,7 +1833,7 @@
       "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
       "distribution": {
         "npx": {
-          "package": "@qoder-ai/qodercli@1.2.7",
+          "package": "@qoder-ai/qodercli@1.2.8",
           "args": [
             "--acp"
           ]
@@ -1843,7 +1843,7 @@
     {
       "id": "qwen-code",
       "name": "Qwen Code",
-      "version": "0.34.0",
+      "version": "0.35.0",
       "description": "Alibaba's Qwen coding assistant",
       "repository": "https://github.com/QwenLM/qwen-code",
       "website": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
@@ -1854,7 +1854,7 @@
       "license_url": "https://github.com/QwenLM/qwen-code/blob/main/LICENSE",
       "distribution": {
         "npx": {
-          "package": "@qwen-code/qwen-code@0.34.0",
+          "package": "@qwen-code/qwen-code@0.35.0",
           "args": [
             "--acp"
           ]

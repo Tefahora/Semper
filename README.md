@@ -2,8 +2,8 @@
 <h1 align="center">Semper</h1>
 <p align="center"><strong>Models change. Semper stays.</strong><br>
 A desktop control room for AI coding agents. Open source, tied to no provider.</p>
-<p align="center"><a href="https://github.com/Tefahora/Semper/releases/download/v0.1.13/Semper_0.1.13_x64-setup.exe"><img src="docs/download.svg" height="52" alt="Download for Windows"></a></p>
-<p align="center"><sub>Version 0.1.13, 12 MB, for Windows 11. <a href="#install">How to install it</a> or <a href="https://github.com/Tefahora/Semper/releases">all versions</a></sub></p>
+<p align="center"><a href="https://github.com/Tefahora/Semper/releases/download/v0.1.14/Semper_0.1.14_x64-setup.exe"><img src="docs/download.svg" height="52" alt="Download for Windows"></a></p>
+<p align="center"><sub>Version 0.1.14, 12 MB, for Windows 11. <a href="#install">How to install it</a> or <a href="https://github.com/Tefahora/Semper/releases">all versions</a></sub></p>
 
 ![A conversation, and beside it the lines that the agent changed](docs/changes.webp)
 
@@ -46,7 +46,7 @@ same habits, whichever model is the best one this month.
 ## Install
 
 1. Install [Git](https://git-scm.com), free: Semper uses it to show changes and to undo them. The choices that its installer offers are fine.
-2. [Download Semper](https://github.com/Tefahora/Semper/releases/download/v0.1.13/Semper_0.1.13_x64-setup.exe) and open the file.
+2. [Download Semper](https://github.com/Tefahora/Semper/releases/download/v0.1.14/Semper_0.1.14_x64-setup.exe) and open the file.
 3. Start Semper and choose the agent to connect. If it is not on your computer yet, the first page helps you to install it, then to sign in.
 4. Add the folder of a project, and write your first message.
 
