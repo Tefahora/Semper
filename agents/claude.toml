@@ -1,0 +1,110 @@
+name = "Claude"
+brand = "claude"
+registry = ["claude-acp"]
+command = "node"
+# By others, among them a library of Anthropic that only they may give: npm brings them at the first use.
+packages.list = "${SEMPER_ROOT}/adapters/claude"
+args = ["${SEMPER_PACKAGES}/node_modules/@agentclientprotocol/claude-agent-acp/dist/index.js"]
+
+# The user may have another one, or another account.
+program_variable = "CLAUDE_CODE_EXECUTABLE"
+# Its other installer puts it here.
+elsewhere = ["${USERPROFILE}/.local/bin/claude.exe"]
+install = "npm install -g @anthropic-ai/claude-code"
+site = "https://code.claude.com/docs"
+account = "https://claude.ai/settings/usage"
+
+# When SEMPER is started from Claude Code: what belongs to that conversation. What the user set for Claude stays.
+env_remove = [
+    "CLAUDECODE",
+    "CLAUDE_AGENT_SDK_VERSION",
+    "CLAUDE_CODE_CHILD_SESSION",
+    "CLAUDE_CODE_DESKTOP_APP_VERSION",
+    "CLAUDE_CODE_ENTRYPOINT",
+    "CLAUDE_CODE_EXECPATH",
+    "CLAUDE_CODE_HOST_SESSION_ID",
+    "CLAUDE_CODE_MESSAGING_SOCKET",
+    "CLAUDE_CODE_MESSAGING_TOKEN",
+    "CLAUDE_CODE_SESSION_ATTENDED",
+    "CLAUDE_CODE_SESSION_ID",
+    "CLAUDE_EFFORT",
+    "CLAUDE_PID",
+]
+
+[update]
+package = "@anthropic-ai/claude-code"
+args = ["update"]
+
+# What the user set up for Claude Code: it works the same here.
+[own_settings]
+variable = "CLAUDE_CONFIG_DIR"
+folder = "${USERPROFILE}/.claude"
+files = ["settings.json", "CLAUDE.md"]
+skills = ["skills"]
+# Beside the folder, unless the variable names another one. Then those of the Claude app.
+connectors = ["../.claude.json", ".claude.json", "${APPDATA}/Claude/claude_desktop_config.json"]
+
+[env]
+# The Claude Code already installed and signed in by the user (2.1.327 or newer).
+CLAUDE_CODE_EXECUTABLE = "${APPDATA}/npm/claude.cmd"
+CLAUDE_AGENT_ACP_PROTOCOL = "v1"
+# Its task list feeds the plan panel. Without this, only some models have it.
+CLAUDE_CODE_ENABLE_TODO_TOOLS = "1"
+# Without this, the agent thinks but tells nothing of it.
+CLAUDE_CODE_THINKING_DISPLAY = "summarized"
+
+# A tool of SEMPER may wait for the user as long as it takes.
+# Otherwise it is given up after 30 minutes.
+CLAUDE_CODE_MCP_TOOL_IDLE_TIMEOUT = "0"
+
+# The memory shows each proposal to the user, and the page of the project only what it was asked for. The preview asks by itself before it starts a server, and before it reads or
+# acts on a web site that is not on this computer. Running JavaScript in a page still needs an approval.
+[meta.claudeCode.options]
+settingSources = ["user", "project", "local"]
+allowedTools = [
+    "mcp__semper__preview_start",
+    "mcp__semper__preview_stop",
+    "mcp__semper__preview_logs",
+    "mcp__semper__preview_navigate",
+    "mcp__semper__preview_tabs",
+    "mcp__semper__preview_read",
+    "mcp__semper__preview_screenshot",
+    "mcp__semper__preview_console",
+    "mcp__semper__preview_click",
+    "mcp__semper__preview_type",
+    "mcp__semper__preview_key",
+    "mcp__semper__preview_scroll",
+    "mcp__semper__preview_wait",
+    "mcp__semper__preview_resize",
+    "mcp__semper__memory_read",
+    "mcp__semper__memory_search",
+    "mcp__semper__memory_propose",
+    "mcp__semper__conversation_propose",
+    "mcp__semper__conversation_look",
+    "mcp__semper__conversation_continue",
+    "mcp__semper__conversation_write",
+    "mcp__semper__artifact_show",
+    "mcp__semper__artifact_edit",
+    "mcp__semper__artifact_read",
+    "mcp__semper__artifact_look",
+    "mcp__semper__project_parts",
+    "mcp__semper__project_explain",
+    "mcp__semper__project_detail",
+    "mcp__semper__diagram_show",
+    "mcp__semper__exchange_show",
+    "mcp__semper__tables_show",
+    "mcp__semper__states_show",
+    "mcp__semper__replies_offer",
+]
+
+# The skills of the user, as a local plugin. Their names begin with the one of its folder.
+[[skills.meta.claudeCode.options.plugins]]
+type = "local"
+path = "${SEMPER_SKILLS}"
+# The user read them before: opening their files needs no other approval.
+[skills.meta.claudeCode.options.settings.permissions]
+allow = ["Read(/${SEMPER_SKILLS_UNIX}/skills/**)"]
+
+[background]
+output = "/claudeCode/toolResponse/backgroundOutputPath"
+later = ["CronCreate", "Monitor", "ScheduleWakeup"]

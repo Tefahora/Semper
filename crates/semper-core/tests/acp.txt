@@ -1,0 +1,705 @@
+# Every word of ACP: `cargo test --test acp` fails when a new version changes this list.
+# Behind ` - `, why SEMPER does not use it. All the others are used.
+
+AgentAuthCapabilities.logout
+AgentAuthCapabilities.status
+AgentCapabilities.auth
+AgentCapabilities.load_session
+AgentCapabilities.mcp_capabilities
+AgentCapabilities.prompt_capabilities
+AgentCapabilities.quota
+AgentCapabilities.session_capabilities
+AgentMethodNames.auth_status
+AgentMethodNames.authenticate
+AgentMethodNames.initialize
+AgentMethodNames.logout
+AgentMethodNames.quota_status
+AgentMethodNames.session_cancel
+AgentMethodNames.session_close
+AgentMethodNames.session_delete
+AgentMethodNames.session_fork
+AgentMethodNames.session_list
+AgentMethodNames.session_load
+AgentMethodNames.session_new
+AgentMethodNames.session_options
+AgentMethodNames.session_prompt
+AgentMethodNames.session_resume
+AgentMethodNames.session_set_config_option
+AgentMethodNames.session_set_mode
+AgentMethodNames.session_set_title
+AgentNotification::AuthStatusUpdateNotification
+AgentNotification::CompleteElicitationNotification
+AgentNotification::ExtNotification - for what is not in the protocol
+AgentNotification::QuotaStatusUpdateNotification
+AgentNotification::SessionNotification
+AgentRequest::CreateElicitationRequest
+AgentRequest::CreateTerminalRequest - agents read, write and run by themselves, and in version 2 of ACP they alone do
+AgentRequest::ExtMethodRequest - for what is not in the protocol
+AgentRequest::KillTerminalRequest - agents read, write and run by themselves, and in version 2 of ACP they alone do
+AgentRequest::ReadTextFileRequest - agents read, write and run by themselves, and in version 2 of ACP they alone do
+AgentRequest::ReleaseTerminalRequest - agents read, write and run by themselves, and in version 2 of ACP they alone do
+AgentRequest::RequestPermissionRequest
+AgentRequest::TerminalOutputRequest - agents read, write and run by themselves, and in version 2 of ACP they alone do
+AgentRequest::WaitForTerminalExitRequest - agents read, write and run by themselves, and in version 2 of ACP they alone do
+AgentRequest::WriteTextFileRequest - agents read, write and run by themselves, and in version 2 of ACP they alone do
+AgentResponse::AuthStatusResponse
+AgentResponse::AuthenticateResponse
+AgentResponse::CloseSessionResponse
+AgentResponse::DeleteSessionResponse
+AgentResponse::ExtMethodResponse - for what is not in the protocol
+AgentResponse::ForkSessionResponse
+AgentResponse::InitializeResponse
+AgentResponse::ListSessionsResponse
+AgentResponse::LoadSessionResponse
+AgentResponse::LogoutResponse
+AgentResponse::NewSessionResponse
+AgentResponse::PromptResponse
+AgentResponse::QuotaStatusResponse
+AgentResponse::ResumeSessionResponse
+AgentResponse::SessionOptionsResponse
+AgentResponse::SetSessionConfigOptionResponse
+AgentResponse::SetSessionModeResponse
+AgentResponse::SetSessionTitleResponse
+Annotations.audience
+Annotations.last_modified - nothing to show the user
+Annotations.priority - nothing to show the user
+AudioContent.annotations
+AudioContent.data
+AudioContent.mime_type
+AuthAccount.active
+AuthAccount.description
+AuthAccount.email
+AuthAccount.label
+AuthAccount.name
+AuthAccount.organization
+AuthCapabilities.terminal
+AuthMethod::Agent
+AuthMethod::Terminal
+AuthMethodAgent.description
+AuthMethodAgent.id
+AuthMethodAgent.name
+AuthMethodTerminal.args
+AuthMethodTerminal.description
+AuthMethodTerminal.env
+AuthMethodTerminal.id
+AuthMethodTerminal.name
+AuthState::Authenticated
+AuthState::NotRequired
+AuthState::Other
+AuthState::Unauthenticated
+AuthState::Unknown
+AuthStatusResponse.accounts
+AuthStatusResponse.state
+AuthStatusUpdateNotification.accounts
+AuthStatusUpdateNotification.state
+AuthenticateRequest.method_id
+AvailableCommand.description
+AvailableCommand.input
+AvailableCommand.name
+AvailableCommandInput::Unstructured
+AvailableCommandsUpdate.available_commands
+BlobResourceContents.blob
+BlobResourceContents.mime_type
+BlobResourceContents.uri
+BooleanPropertySchema.default
+BooleanPropertySchema.description
+BooleanPropertySchema.title
+CancelNotification.session_id
+CancelRequestNotification.request_id - what the user gives up has a process of its own, which is stopped
+ClientCapabilities.auth
+ClientCapabilities.elicitation
+ClientCapabilities.fs - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientCapabilities.plan
+ClientCapabilities.session
+ClientCapabilities.subagents
+ClientCapabilities.terminal - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientMethodNames.auth_status_update
+ClientMethodNames.elicitation_complete
+ClientMethodNames.elicitation_create
+ClientMethodNames.fs_read_text_file - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientMethodNames.fs_write_text_file - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientMethodNames.quota_status_update
+ClientMethodNames.session_request_permission
+ClientMethodNames.session_update
+ClientMethodNames.terminal_create - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientMethodNames.terminal_kill - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientMethodNames.terminal_output - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientMethodNames.terminal_release - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientMethodNames.terminal_wait_for_exit - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientNotification::CancelNotification
+ClientNotification::ExtNotification - for what is not in the protocol
+ClientRequest::AuthStatusRequest
+ClientRequest::AuthenticateRequest
+ClientRequest::CloseSessionRequest
+ClientRequest::DeleteSessionRequest
+ClientRequest::ExtMethodRequest - for what is not in the protocol
+ClientRequest::ForkSessionRequest
+ClientRequest::InitializeRequest
+ClientRequest::ListSessionsRequest
+ClientRequest::LoadSessionRequest
+ClientRequest::LogoutRequest
+ClientRequest::NewSessionRequest
+ClientRequest::PromptRequest
+ClientRequest::QuotaStatusRequest
+ClientRequest::ResumeSessionRequest
+ClientRequest::SessionOptionsRequest
+ClientRequest::SetSessionConfigOptionRequest
+ClientRequest::SetSessionModeRequest
+ClientRequest::SetSessionTitleRequest
+ClientResponse::CreateElicitationResponse
+ClientResponse::CreateTerminalResponse - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientResponse::ExtMethodResponse - for what is not in the protocol
+ClientResponse::KillTerminalResponse - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientResponse::ReadTextFileResponse - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientResponse::ReleaseTerminalResponse - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientResponse::RequestPermissionResponse
+ClientResponse::TerminalOutputResponse - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientResponse::WaitForTerminalExitResponse - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientResponse::WriteTextFileResponse - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ClientSessionCapabilities.compaction
+ClientSessionCapabilities.config_options
+ClientSessionCapabilities.cursors
+ClientSessionCapabilities.notices
+ClientSessionCapabilities.prompt_suggestions
+CloseSessionRequest.session_id
+CompactionStatus::Cancelled
+CompactionStatus::Completed
+CompactionStatus::Failed
+CompactionStatus::InProgress
+CompactionStatus::Other
+CompactionSummaryChunk.compaction_id
+CompactionSummaryChunk.content
+CompactionUpdate.compaction_id
+CompactionUpdate.error
+CompactionUpdate.status
+CompactionUpdate.summary
+CompleteElicitationNotification.elicitation_id
+ConfigOptionUpdate.config_options
+Content.content
+ContentBlock::Audio
+ContentBlock::Image
+ContentBlock::Resource
+ContentBlock::ResourceLink
+ContentBlock::Text
+ContentChunk.content
+ContentChunk.message_id
+Cost.amount
+Cost.currency
+CreateElicitationRequest.message
+CreateElicitationRequest.mode
+CreateElicitationResponse.action
+CreateTerminalRequest.args - agents read, write and run by themselves, and in version 2 of ACP they alone do
+CreateTerminalRequest.command - agents read, write and run by themselves, and in version 2 of ACP they alone do
+CreateTerminalRequest.cwd - agents read, write and run by themselves, and in version 2 of ACP they alone do
+CreateTerminalRequest.env - agents read, write and run by themselves, and in version 2 of ACP they alone do
+CreateTerminalRequest.output_byte_limit - agents read, write and run by themselves, and in version 2 of ACP they alone do
+CreateTerminalRequest.session_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+CreateTerminalResponse.terminal_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+CurrentModeUpdate.current_mode_id
+CursorAnchor::AgentMessage - the user goes back to one of their messages
+CursorAnchor::AgentThought - the user goes back to one of their messages
+CursorAnchor::Compaction - the user goes back to one of their messages
+CursorAnchor::Other
+CursorAnchor::SessionMessage - the user goes back to one of their messages
+CursorAnchor::ToolCall - the user goes back to one of their messages
+CursorAnchor::UserMessage
+CursorAnchorPosition::After - the user goes back to before a message
+CursorAnchorPosition::Before
+CursorAnchorPosition::Other
+CursorCapabilities.fork
+CursorCompactionAnchor.compaction_id - the user goes back to one of their messages
+CursorCompactionAnchor.position - the user goes back to one of their messages
+CursorMessageAnchor.message_id
+CursorMessageAnchor.position
+CursorToolCallAnchor.position - the user goes back to one of their messages
+CursorToolCallAnchor.tool_call_id - the user goes back to one of their messages
+CursorUpdate.anchor
+CursorUpdate.capabilities
+CursorUpdate.cursor_id
+DeleteSessionRequest.session_id
+Diff.new_text
+Diff.old_text
+Diff.path
+ElicitationAcceptAction.content
+ElicitationAction::Accept
+ElicitationAction::Cancel
+ElicitationAction::Decline
+ElicitationAction::Other
+ElicitationCapabilities.form
+ElicitationCapabilities.url
+ElicitationContentValue::Boolean
+ElicitationContentValue::Integer
+ElicitationContentValue::Number
+ElicitationContentValue::String
+ElicitationContentValue::StringArray
+ElicitationFormMode.requested_schema
+ElicitationFormMode.scope - the question is shown in the conversation that the agent works for; outside of one, SEMPER says that it takes none
+ElicitationMode::Form
+ElicitationMode::Other
+ElicitationMode::Url
+ElicitationPropertySchema::Array
+ElicitationPropertySchema::Boolean
+ElicitationPropertySchema::Integer
+ElicitationPropertySchema::Number
+ElicitationPropertySchema::Other
+ElicitationPropertySchema::String
+ElicitationRequestScope.request_id - the question is shown in the conversation that the agent works for; outside of one, SEMPER says that it takes none
+ElicitationSchema.description
+ElicitationSchema.properties
+ElicitationSchema.required
+ElicitationSchema.title
+ElicitationSchema.type_
+ElicitationSchemaType::Object
+ElicitationScope::Request - the question is shown in the conversation that the agent works for; outside of one, SEMPER says that it takes none
+ElicitationScope::Session - the question is shown in the conversation that the agent works for; outside of one, SEMPER says that it takes none
+ElicitationSessionScope.session_id - the question is shown in the conversation that the agent works for
+ElicitationSessionScope.tool_call_id - the question is shown in the conversation that the agent works for; outside of one, SEMPER says that it takes none
+ElicitationUrlMode.elicitation_id
+ElicitationUrlMode.scope - the question is shown in the conversation that the agent works for; outside of one, SEMPER says that it takes none
+ElicitationUrlMode.url
+EmbeddedResource.annotations
+EmbeddedResource.resource
+EmbeddedResourceResource::BlobResourceContents
+EmbeddedResourceResource::TextResourceContents
+EnumOption.description
+EnumOption.title
+EnumOption.value
+EnvVariable.name
+EnvVariable.value
+Error.code
+Error.data - the message says it to the user
+Error.message
+ErrorCode::AuthRequired
+ErrorCode::InternalError
+ErrorCode::InvalidParams
+ErrorCode::InvalidRequest
+ErrorCode::MethodNotFound
+ErrorCode::Other
+ErrorCode::ParseError
+ErrorCode::QuotaExceeded
+ErrorCode::RequestCancelled
+ErrorCode::ResourceNotFound
+ErrorStopReason.error
+ExtNotification.method - for what is not in the protocol
+ExtNotification.params - for what is not in the protocol
+ExtRequest.method - for what is not in the protocol
+ExtRequest.params - for what is not in the protocol
+FileSystemCapabilities.read_text_file - agents read, write and run by themselves, and in version 2 of ACP they alone do
+FileSystemCapabilities.write_text_file - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ForkSessionRequest.additional_directories - the copy gets them when it goes on
+ForkSessionRequest.config_options - the copy gets them when it goes on
+ForkSessionRequest.cursor_id
+ForkSessionRequest.cwd
+ForkSessionRequest.mcp_servers - the copy gets them when it goes on
+ForkSessionRequest.session_id
+ForkSessionRequest.system_prompt - the copy gets them when it goes on
+ForkSessionResponse.config_options - the copy tells its settings when it goes on
+ForkSessionResponse.modes - the copy tells its settings when it goes on
+ForkSessionResponse.session_id
+GeneralMethodNames.cancel_request - what the user gives up has a process of its own, which is stopped
+HttpHeader.name
+HttpHeader.value
+IdleStateUpdate.stop_reason
+IdleStopReason::Cancelled
+IdleStopReason::EndTurn
+IdleStopReason::Error
+IdleStopReason::MaxTokens
+IdleStopReason::MaxTurnRequests
+IdleStopReason::Other
+IdleStopReason::Refusal
+ImageContent.annotations
+ImageContent.data
+ImageContent.mime_type
+ImageContent.uri
+Implementation.name
+Implementation.title
+Implementation.version
+InitialSessionConfigOption.config_id
+InitialSessionConfigOption.value
+InitializeRequest.client_capabilities
+InitializeRequest.client_info
+InitializeRequest.protocol_version
+InitializeResponse.agent_capabilities
+InitializeResponse.agent_info - the registry gives the name, and the program its version
+InitializeResponse.auth_methods
+InitializeResponse.protocol_version
+IntegerPropertySchema.default
+IntegerPropertySchema.description
+IntegerPropertySchema.maximum
+IntegerPropertySchema.minimum
+IntegerPropertySchema.title
+KillTerminalRequest.session_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+KillTerminalRequest.terminal_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ListSessionsRequest.cursor
+ListSessionsRequest.cwd
+ListSessionsResponse.next_cursor
+ListSessionsResponse.sessions
+LoadSessionRequest.additional_directories
+LoadSessionRequest.config_options
+LoadSessionRequest.cwd
+LoadSessionRequest.mcp_servers
+LoadSessionRequest.session_id
+LoadSessionRequest.system_prompt
+LoadSessionResponse.config_options
+LoadSessionResponse.modes
+McpCapabilities.http
+McpCapabilities.sse - MCP gave it up for HTTP, and version 2 of ACP has no more of it
+McpServer::Http
+McpServer::Sse - MCP gave it up for HTTP, and version 2 of ACP has no more of it
+McpServer::Stdio
+McpServerHttp.headers
+McpServerHttp.name
+McpServerHttp.url
+McpServerSse.headers - MCP gave it up for HTTP, and version 2 of ACP has no more of it
+McpServerSse.name - MCP gave it up for HTTP, and version 2 of ACP has no more of it
+McpServerSse.url - MCP gave it up for HTTP, and version 2 of ACP has no more of it
+McpServerStdio.args
+McpServerStdio.command
+McpServerStdio.env
+McpServerStdio.name
+MultiSelectItems::Other
+MultiSelectItems::String
+MultiSelectItems::Titled
+MultiSelectPropertySchema.default
+MultiSelectPropertySchema.description
+MultiSelectPropertySchema.items
+MultiSelectPropertySchema.max_items
+MultiSelectPropertySchema.min_items
+MultiSelectPropertySchema.title
+NewSessionRequest.additional_directories
+NewSessionRequest.config_options
+NewSessionRequest.cwd
+NewSessionRequest.mcp_servers
+NewSessionRequest.system_prompt
+NewSessionResponse.config_options
+NewSessionResponse.modes
+NewSessionResponse.session_id
+Notice.description
+Notice.severity
+Notice.title
+NoticeSeverity::Error
+NoticeSeverity::Info
+NoticeSeverity::Other
+NoticeSeverity::Warning
+NumberPropertySchema.default
+NumberPropertySchema.description
+NumberPropertySchema.maximum
+NumberPropertySchema.minimum
+NumberPropertySchema.title
+OtherCursorAnchor.fields - what SEMPER does not know yet has no meaning here
+OtherCursorAnchor.type_
+OtherElicitationAction.action
+OtherElicitationAction.fields - what SEMPER does not know yet has no meaning here
+OtherElicitationMode.fields - what SEMPER does not know yet has no meaning here
+OtherElicitationMode.mode
+OtherElicitationMode.scope - a way to ask that SEMPER does not know is refused
+OtherElicitationPropertySchema.fields - what SEMPER does not know yet has no meaning here
+OtherElicitationPropertySchema.type_
+OtherMultiSelectItems.fields - what SEMPER does not know yet has no meaning here
+OtherMultiSelectItems.type_
+OtherStateUpdate.fields - what SEMPER does not know yet has no meaning here
+OtherStateUpdate.state
+OtherStopReason.fields - what SEMPER does not know yet has no meaning here
+OtherStopReason.stop_reason
+PermissionOption.kind
+PermissionOption.name
+PermissionOption.option_id
+PermissionOptionKind::AllowAlways
+PermissionOptionKind::AllowOnce
+PermissionOptionKind::RejectAlways
+PermissionOptionKind::RejectOnce
+Plan.entries
+PlanEntry.content
+PlanEntry.priority - the order of the steps tells it
+PlanEntry.status
+PlanEntryPriority::High - the order of the steps tells it
+PlanEntryPriority::Low - the order of the steps tells it
+PlanEntryPriority::Medium - the order of the steps tells it
+PlanEntryStatus::Completed
+PlanEntryStatus::InProgress
+PlanEntryStatus::Pending
+PlanItems.entries
+PlanItems.plan_id
+PlanMarkdown.content
+PlanMarkdown.path
+PlanMarkdown.plan_id
+PlanRemoved.plan_id
+PlanUpdate.plan
+PlanUpdateContent::Items
+PlanUpdateContent::Markdown
+PromptCapabilities.audio
+PromptCapabilities.embedded_context
+PromptCapabilities.image
+PromptRequest.prompt
+PromptRequest.session_id
+PromptResponse.stop_reason
+PromptSuggestion.prompt
+PromptSuggestionsCapabilities.audio - a suggestion is only words
+PromptSuggestionsCapabilities.embedded_context - a suggestion is only words
+PromptSuggestionsCapabilities.image - a suggestion is only words
+PromptSuggestionsUpdate.suggestions
+ProtocolLevelNotification::CancelRequestNotification - what the user gives up has a process of its own, which is stopped
+QuotaExceededErrorData.meter_id - not final: a share in percent is enough until then
+QuotaExceededErrorData.pool_id - not final: a share in percent is enough until then
+QuotaExceededErrorData.resets_at - the limits of the account tell it
+QuotaMeter.label
+QuotaMeter.limit
+QuotaMeter.meter_id - not final: a share in percent is enough until then
+QuotaMeter.remaining
+QuotaMeter.resets_at
+QuotaMeter.status
+QuotaMeter.unit - not final: a share in percent is enough until then
+QuotaMeter.used
+QuotaMeter.used_percent
+QuotaMeter.window
+QuotaMeterStatus::Exceeded
+QuotaMeterStatus::Ok
+QuotaMeterStatus::Other
+QuotaMeterStatus::Warning
+QuotaPool.description - not final: a share in percent is enough until then
+QuotaPool.label
+QuotaPool.meters
+QuotaPool.pool_id - not final: a share in percent is enough until then
+QuotaPool.state - not final: a share in percent is enough until then
+QuotaPool.url
+QuotaPoolState::Available - not final: a share in percent is enough until then
+QuotaPoolState::Exhausted - not final: a share in percent is enough until then
+QuotaPoolState::Other - not final: a share in percent is enough until then
+QuotaPoolState::Unavailable - not final: a share in percent is enough until then
+QuotaStatusResponse.pools
+QuotaStatusUpdateNotification.pools
+ReadTextFileRequest.limit - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ReadTextFileRequest.line - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ReadTextFileRequest.path - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ReadTextFileRequest.session_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ReadTextFileResponse.content - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ReleaseTerminalRequest.session_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ReleaseTerminalRequest.terminal_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+Request.id
+Request.method
+Request.params
+RequestId::Null
+RequestId::Number
+RequestId::Str
+RequestPermissionOutcome::Cancelled
+RequestPermissionOutcome::Selected
+RequestPermissionRequest.options
+RequestPermissionRequest.session_id
+RequestPermissionRequest.tool_call
+RequestPermissionResponse.outcome
+ResourceLink.annotations
+ResourceLink.description
+ResourceLink.mime_type - the name of the file tells it
+ResourceLink.name
+ResourceLink.size - the file is one click away
+ResourceLink.title
+ResourceLink.uri
+Response::Error
+Response::Result
+ResumeSessionRequest.additional_directories
+ResumeSessionRequest.config_options
+ResumeSessionRequest.cwd
+ResumeSessionRequest.mcp_servers
+ResumeSessionRequest.session_id
+ResumeSessionRequest.system_prompt
+ResumeSessionResponse.config_options
+ResumeSessionResponse.modes
+Role::Assistant
+Role::User
+SelectedPermissionOutcome.option_id
+SessionCapabilities.additional_directories
+SessionCapabilities.close
+SessionCapabilities.delete
+SessionCapabilities.fork
+SessionCapabilities.list
+SessionCapabilities.options
+SessionCapabilities.resume
+SessionCapabilities.system_prompt
+SessionCapabilities.title
+SessionConfigBoolean.current_value
+SessionConfigKind::Boolean
+SessionConfigKind::Select
+SessionConfigOption.category
+SessionConfigOption.description
+SessionConfigOption.id
+SessionConfigOption.kind
+SessionConfigOption.name
+SessionConfigOptionCategory::Mode
+SessionConfigOptionCategory::Model
+SessionConfigOptionCategory::ModelConfig
+SessionConfigOptionCategory::Other
+SessionConfigOptionCategory::Speed
+SessionConfigOptionCategory::ThoughtLevel
+SessionConfigOptionValue::Boolean
+SessionConfigOptionValue::ValueId
+SessionConfigOptionsCapabilities.boolean
+SessionConfigSelect.current_value
+SessionConfigSelect.options
+SessionConfigSelectGroup.group
+SessionConfigSelectGroup.name
+SessionConfigSelectGroup.options
+SessionConfigSelectOption.description
+SessionConfigSelectOption.name
+SessionConfigSelectOption.value
+SessionConfigSelectOptions::Grouped
+SessionConfigSelectOptions::Ungrouped
+SessionInfo.additional_directories - those of the project were asked for
+SessionInfo.cwd - those of the project were asked for
+SessionInfo.session_id
+SessionInfo.title
+SessionInfo.updated_at
+SessionInfoUpdate.title
+SessionInfoUpdate.updated_at - SEMPER knows when
+SessionMessage.content
+SessionMessage.message_id
+SessionMessage.recipient_message_id - only who sent it counts
+SessionMessage.recipient_session_id - only who sent it counts
+SessionMessage.sender_message_id - only who sent it counts
+SessionMessage.sender_session_id
+SessionMessageChunk.content
+SessionMessageChunk.message_id
+SessionMode.description
+SessionMode.id
+SessionMode.name
+SessionModeState.available_modes
+SessionModeState.current_mode_id
+SessionNotification.session_id
+SessionNotification.update
+SessionOptionsRequest.additional_directories - asked before a conversation, for no folder
+SessionOptionsRequest.cwd
+SessionOptionsRequest.session_id - asked before a conversation, for no folder
+SessionOptionsResponse.config_options
+SessionOptionsResponse.modes
+SessionReference.session_id - the other agent has an action of its own
+SessionSystemPromptCapabilities.mode - SEMPER adds to what an agent is told, and never replaces it
+SessionSystemPromptModeCapabilities.override_ - SEMPER adds to what an agent is told, and never replaces it
+SessionUpdate::AgentMessageChunk
+SessionUpdate::AgentThoughtChunk
+SessionUpdate::AvailableCommandsUpdate
+SessionUpdate::CompactionSummaryChunk
+SessionUpdate::CompactionUpdate
+SessionUpdate::ConfigOptionUpdate
+SessionUpdate::CurrentModeUpdate
+SessionUpdate::CursorUpdate
+SessionUpdate::Notice
+SessionUpdate::Plan
+SessionUpdate::PlanRemoved
+SessionUpdate::PlanUpdate
+SessionUpdate::PromptSuggestionsUpdate
+SessionUpdate::SessionInfoUpdate
+SessionUpdate::SessionMessage
+SessionUpdate::SessionMessageChunk
+SessionUpdate::SubagentUpdate
+SessionUpdate::ToolCall
+SessionUpdate::ToolCallUpdate
+SessionUpdate::UsageUpdate
+SessionUpdate::UserMessageChunk
+SetSessionConfigOptionRequest.config_id
+SetSessionConfigOptionRequest.session_id
+SetSessionConfigOptionRequest.value
+SetSessionConfigOptionResponse.config_options
+SetSessionModeRequest.mode_id
+SetSessionModeRequest.session_id
+SetSessionTitleRequest.session_id
+SetSessionTitleRequest.title
+SetSessionTitleResponse.title - the title is the one of the user
+StateUpdate::Idle
+StateUpdate::Other
+StateUpdate::RequiresAction
+StateUpdate::Running
+StateUpdate::Unknown
+StopReason::Cancelled
+StopReason::EndTurn
+StopReason::MaxTokens
+StopReason::MaxTurnRequests
+StopReason::Refusal
+StringFormat::Date
+StringFormat::DateTime
+StringFormat::Email
+StringFormat::Uri
+StringMultiSelectItems.values
+StringPropertySchema.default
+StringPropertySchema.description
+StringPropertySchema.enum_values
+StringPropertySchema.format
+StringPropertySchema.max_length
+StringPropertySchema.min_length
+StringPropertySchema.one_of
+StringPropertySchema.pattern
+StringPropertySchema.title
+SubagentSessionCapabilities.cancel
+SubagentUpdate.additional_directories - it works in the project
+SubagentUpdate.capabilities
+SubagentUpdate.cwd - it works in the project
+SubagentUpdate.description
+SubagentUpdate.session_id
+SubagentUpdate.state
+SubagentUpdate.title
+SystemPrompt.content
+SystemPrompt.mode - SEMPER adds to what an agent is told, and never replaces it
+SystemPromptMode::Append
+SystemPromptMode::Other
+SystemPromptMode::Override - SEMPER adds to what an agent is told, and never replaces it
+Terminal.terminal_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TerminalExitStatus.exit_code - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TerminalExitStatus.signal - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TerminalOutputRequest.session_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TerminalOutputRequest.terminal_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TerminalOutputResponse.exit_status - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TerminalOutputResponse.output - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TerminalOutputResponse.truncated - agents read, write and run by themselves, and in version 2 of ACP they alone do
+TextContent.annotations
+TextContent.text
+TextResourceContents.mime_type - the name of the file tells it
+TextResourceContents.text
+TextResourceContents.uri
+TitledMultiSelectItems.options
+ToolCall.content
+ToolCall.kind
+ToolCall.locations
+ToolCall.name - the title tells it better
+ToolCall.raw_input
+ToolCall.raw_output
+ToolCall.status
+ToolCall.title
+ToolCall.tool_call_id
+ToolCallContent::Content
+ToolCallContent::Diff
+ToolCallContent::Session - the other agent has an action of its own
+ToolCallContent::Terminal - agents read, write and run by themselves, and in version 2 of ACP they alone do
+ToolCallLocation.line
+ToolCallLocation.path
+ToolCallStatus::Completed
+ToolCallStatus::Failed
+ToolCallStatus::InProgress
+ToolCallStatus::Pending
+ToolCallUpdate.fields
+ToolCallUpdate.tool_call_id
+ToolCallUpdateFields.content
+ToolCallUpdateFields.kind
+ToolCallUpdateFields.locations
+ToolCallUpdateFields.name - the title tells it better
+ToolCallUpdateFields.raw_input
+ToolCallUpdateFields.raw_output
+ToolCallUpdateFields.status
+ToolCallUpdateFields.title
+ToolKind::Delete
+ToolKind::Edit
+ToolKind::Execute
+ToolKind::Fetch
+ToolKind::Move
+ToolKind::Other
+ToolKind::Read
+ToolKind::Search
+ToolKind::SwitchMode
+ToolKind::Think
+UnstructuredCommandInput.hint
+UsageUpdate.cost
+UsageUpdate.size
+UsageUpdate.used
+WaitForTerminalExitRequest.session_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+WaitForTerminalExitRequest.terminal_id - agents read, write and run by themselves, and in version 2 of ACP they alone do
+WaitForTerminalExitResponse.exit_status - agents read, write and run by themselves, and in version 2 of ACP they alone do
+WriteTextFileRequest.content - agents read, write and run by themselves, and in version 2 of ACP they alone do
+WriteTextFileRequest.path - agents read, write and run by themselves, and in version 2 of ACP they alone do
+WriteTextFileRequest.session_id - agents read, write and run by themselves, and in version 2 of ACP they alone do

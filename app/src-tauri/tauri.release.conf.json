@@ -1,0 +1,23 @@
+{
+  "bundle": {
+    "resources": {
+      "../../agents/": "agents/",
+      "../../adapters/claude/package.json": "adapters/claude/package.json",
+      "../../adapters/claude/package-lock.json": "adapters/claude/package-lock.json",
+      "../../adapters/opencode/": "adapters/opencode/",
+      "../../LICENSE": "LICENSE.txt",
+      "../../THIRD-PARTY.txt": "THIRD-PARTY.txt",
+      "../../target/LIBRARIES.txt": "LIBRARIES.txt"
+    },
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico",
+        "sidebarImage": "installer/side.bmp",
+        "headerImage": "installer/header.bmp",
+        "installerHooks": "installer/look.nsh",
+        "languages": ["English", "German", "Spanish", "French", "Italian", "Japanese", "Korean", "Dutch", "Polish", "PortugueseBR", "SimpChinese"]
+      }
+    }
+  }
+}

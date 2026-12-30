@@ -1,0 +1,13 @@
+[package]
+name = "semper-probe"
+version = "0.1.0"
+edition = "2024"
+license.workspace = true
+rust-version.workspace = true
+default-run = "semper-probe"
+
+[dependencies]
+anyhow = "1.0.105"
+serde_json = "1"
+semper-core = { version = "0.1.0", path = "../semper-core" }
+tokio = { version = "1.55.0", features = ["rt-multi-thread", "macros", "sync", "time"] }

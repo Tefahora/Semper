@@ -1,0 +1,52 @@
+name = "OpenCode"
+brand = "opencode"
+registry = ["opencode", "opencode-v2"]
+# The one that the user installed and signed in to.
+command = "opencode"
+args = ["acp"]
+
+install = "npm install -g @opencode/cli"
+site = "https://opencode.ai/docs"
+
+# The user pays by use, or it tells no cost.
+tells_cost = true
+
+# Seen with 2.6.7. Once it is put right, this does nothing.
+early_commands = true
+
+[update]
+package = "@opencode/cli"
+args = ["upgrade", "#"]
+
+# What the user set up for OpenCode: it works the same here.
+[own_settings]
+folder = "${USERPROFILE}/.config/opencode"
+files = ["opencode.jsonc|opencode.json", "AGENTS.md"]
+skills = ["skills", "skill"]
+connectors = ["opencode.jsonc|opencode.json"]
+
+[env]
+# No skills, until there are some.
+SEMPER_SKILLS_FOLDER = "${SEMPER_ROOT}/adapters/opencode/global"
+# Its task list feeds the plan panel.
+OPENCODE_CONFIG_CONTENT = '{ "experimental": { "todo": true }, "skills": ["{env:SEMPER_SKILLS_FOLDER}"] }'
+
+# The skills of the user, added to those of the project.
+[skills.env]
+SEMPER_SKILLS_FOLDER = "${SEMPER_SKILLS}/skills"
+
+[background]
+output_after = "Output is streaming to: "
+process = "/metadata/pid"
+
+# Who is paid: OpenCode itself, or the provider of a key of the user.
+[accounts]
+opencode = "https://opencode.ai/auth"
+deepseek = "https://platform.deepseek.com/usage"
+openrouter = "https://openrouter.ai/activity"
+openai = "https://platform.openai.com/usage"
+anthropic = "https://platform.claude.com/usage"
+
+[tasks]
+tool = "todowrite"
+list = "/todos"

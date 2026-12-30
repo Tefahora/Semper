@@ -1,0 +1,60 @@
+name = "Nunc"
+brand = "nunc"
+command = "nunc"
+# Where it goes when it is not in the path.
+elsewhere = ["${USERPROFILE}/.nunc/bin/nunc.exe"]
+
+# The user pays by use, with a key of their own.
+tells_cost = true
+offers_choices = true
+
+# The tools of SEMPER that need no approval, as in `claude.toml`, that says why.
+[meta.nunc.allow]
+semper = [
+    "preview_start",
+    "preview_stop",
+    "preview_logs",
+    "preview_navigate",
+    "preview_tabs",
+    "preview_read",
+    "preview_screenshot",
+    "preview_console",
+    "preview_click",
+    "preview_type",
+    "preview_key",
+    "preview_scroll",
+    "preview_wait",
+    "preview_resize",
+    "memory_read",
+    "memory_search",
+    "memory_propose",
+    "conversation_propose",
+    "conversation_look",
+    "conversation_continue",
+    "conversation_write",
+    "artifact_show",
+    "artifact_edit",
+    "artifact_read",
+    "artifact_look",
+    "project_parts",
+    "project_explain",
+    "project_detail",
+    "diagram_show",
+    "exchange_show",
+    "tables_show",
+    "states_show",
+]
+
+# What the user set up for Nunc. It writes the first one itself, with each setting as a comment.
+[own_settings]
+variable = "NUNC_HOME"
+folder = "${USERPROFILE}/.nunc"
+files = ["config.toml", "AGENTS.md"]
+connectors = ["config.toml"]
+
+# Who is paid: the provider of the key.
+[accounts]
+go = "https://opencode.ai/auth"
+zen = "https://opencode.ai/auth"
+deepseek = "https://platform.deepseek.com/usage"
+openrouter = "https://openrouter.ai/activity"

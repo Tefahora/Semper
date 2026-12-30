@@ -1,0 +1,28 @@
+[package]
+name = "semper-core"
+version = "0.1.0"
+edition = "2024"
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+agent-client-protocol = { version = "5", features = ["unstable_prompt_suggestions", "unstable_quota", "unstable_session_cursors", "unstable_session_fork"] }
+anyhow = "1.0.105"
+async-trait = "0.1"
+base64 = "0.23.1"
+getrandom = "0.4.4"
+ignore = "0.4.35"
+percent-encoding = "2.3.2"
+portable-pty = "0.9.0"
+process-wrap = { version = "11.1.0", features = ["tokio1", "job-object", "kill-on-drop"] }
+reqwest = { version = "0.13.2", default-features = false, features = ["native-tls", "system-proxy"] }
+rmcp = { version = "3.17.0", default-features = false, features = ["auth", "client", "reqwest-native-tls", "transport-streamable-http-client-reqwest"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+tokio = { version = "1.55.0", features = ["rt-multi-thread", "macros", "process", "io-util", "sync", "time", "fs", "net", "io-std"] }
+tokio-util = { version = "0.7.20", features = ["compat"] }
+toml = "1.2.3"
+which = "8.0.7"
+win32job = "2.1.0"
+windows = { version = "0.101.0", features = ["Win32_Foundation", "Win32_Networking_WinHttp", "Win32_Security_Credentials", "Win32_System_Diagnostics_ToolHelp", "Win32_System_JobObjects", "Win32_System_Registry", "Win32_System_RestartManager", "Win32_Globalization", "Win32_System_Threading"] }

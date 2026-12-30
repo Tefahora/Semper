@@ -1,0 +1,73 @@
+/* The page of the charter only. What it shows is drawn by `style.css`. */
+html, body { height: auto; }
+body { overflow: auto; background: var(--frame); }
+.charter { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 6px; max-width: 1280px; margin: 0 auto; padding: 6px; }
+.charter > nav { position: sticky; top: 6px; align-self: start; display: grid; gap: 2px; height: calc(100vh - 12px); align-content: start; padding: 20px 8px; background: var(--side); border-radius: var(--round-4); }
+.charter > nav a { padding: 6px 12px; font-size: var(--text-3); color: var(--ink); text-decoration: none; border-radius: var(--round-2); }
+.charter > nav a:hover { background: var(--fill); }
+.charter > nav .brand { margin: 0 12px 16px; }
+.charter > nav button { margin: 16px 12px 0; }
+.charter > main { padding: 56px 56px 96px; background: var(--main); border-radius: var(--round-4); }
+.charter .brand { color: var(--ink); }
+.charter .hero { display: flex; align-items: center; gap: 28px; margin-bottom: 40px; }
+.charter .hero .brand { gap: 20px; font-size: 72px; }
+.charter .hero .brand .logo { width: 88px; height: 88px; }
+.charter .hero + p { max-width: 62ch; font-size: var(--text-5); color: var(--muted); }
+.charter section { margin-top: 72px; scroll-margin-top: 24px; }
+.charter h2 { margin-bottom: 8px; font-size: var(--text-6); font-weight: 600; }
+.charter h2 + p, .charter .lead { max-width: 66ch; margin-bottom: 24px; color: var(--muted); }
+.charter h3 { margin: 32px 0 12px; font-size: var(--text-4); font-weight: 600; }
+.charter dl, .charter dd, .charter ul, .charter ol { margin: 0; padding: 0; }
+.charter small { font-size: var(--text-2); color: var(--muted); }
+.ideas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 40px; margin-top: 40px; }
+.ideas strong { display: block; font-size: var(--text-4); font-weight: 600; }
+.ideas span { color: var(--muted); }
+.marks { display: flex; flex-wrap: wrap; align-items: end; gap: 40px; }
+.marks figure { margin: 0; display: grid; justify-items: center; gap: 12px; text-align: center; }
+.marks figcaption { font-size: var(--text-2); color: var(--muted); }
+.marks .logo { width: var(--size); height: var(--size); }
+.marks .alive { width: 72px; height: 72px; }
+.sense { display: grid; }
+.sense > div { display: grid; grid-template-columns: 56px 120px 1fr 210px; align-items: center; gap: 20px; padding: 16px 0; border-top: 1px solid var(--line); }
+.sense i { width: 56px; height: 40px; border-radius: var(--round-3); }
+.sense strong { font-weight: 600; }
+.sense .shown { display: flex; align-items: center; gap: 12px; }
+.sense .shown .need { color: var(--on-asks); background: var(--asks); }
+.sense .notice { margin: 0; }
+.grounds { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px 20px; }
+.grounds div { display: flex; align-items: center; gap: 12px; font-size: var(--text-3); }
+.grounds i { flex: none; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: var(--round-2); }
+.steps { display: grid; }
+.steps > div { display: grid; grid-template-columns: 300px 90px 1fr; align-items: center; gap: 20px; padding: 12px 0; border-top: 1px solid var(--line); }
+.shapes { display: flex; flex-wrap: wrap; gap: 24px; }
+.shapes figure { width: 150px; margin: 0; }
+.shapes figure > i { display: block; height: 72px; margin-bottom: 12px; background: var(--raised); border: 1px solid var(--line); }
+.shapes figcaption { font-size: var(--text-2); color: var(--muted); }
+.spaces { display: flex; align-items: end; gap: 24px; }
+.spaces div { display: grid; justify-items: center; gap: 8px; font-size: var(--text-2); color: var(--muted); }
+.spaces i { height: 36px; background: var(--accent); opacity: 0.45; }
+.drawings { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 12px 20px; }
+.called { display: block; padding: 0; font: 400 var(--text-1) var(--mono, monospace); color: var(--muted); background: none; }
+.drawings svg { justify-self: center; }
+.drawings div { display: grid; grid-template-columns: 20px minmax(0, 1fr); align-items: center; gap: 12px; min-height: 34px; font-size: var(--text-3); }
+.drawings .icon { color: var(--muted); }
+.drawings .icon.solid { width: 20px; height: 20px; padding: 0; }
+.things { display: grid; }
+.things > div { display: grid; grid-template-columns: 300px 1fr; align-items: center; gap: 20px; min-height: 64px; padding: 12px 0; border-top: 1px solid var(--line); }
+.things > div > :first-child { display: flex; align-items: center; gap: 12px; }
+.words { width: 100%; border-collapse: collapse; }
+.words th, .words td { padding: 12px 20px 12px 0; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.words th { font-size: var(--text-2); font-weight: 500; color: var(--muted); border: 0; }
+.words td:nth-child(2) { color: var(--muted); text-decoration: line-through; }
+.words td:nth-child(3) { color: var(--muted); }
+.things h4 { margin: 0; font-size: var(--text-3); font-weight: 600; }
+.things .signs { display: flex; align-items: center; gap: 12px; }
+.charter ul.before { list-style: disc; }
+.charter .before { display: grid; gap: 12px; padding-left: 24px; list-style: decimal; max-width: 70ch; }
+@media (max-width: 860px) {
+  .charter { grid-template-columns: 1fr; }
+  .charter > nav { display: none; }
+  .charter > main { padding: 32px 20px; }
+  .charter .hero .brand { font-size: 44px; }
+  .ideas, .sense > div, .steps > div, .things > div { grid-template-columns: 1fr; gap: 8px; }
+}
