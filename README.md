@@ -61,8 +61,8 @@ links Semper to it, about 75 MB. Newer versions then come by themselves, and one
 
 Semper begins empty: you connect the ones you want. It shows first those that are already on your computer.
 
-- **Tried:** [Claude Code](https://code.claude.com/docs), [OpenCode](https://opencode.ai), [Antigravity](https://antigravity.google) of Google and
-  [Qwen Code](https://github.com/QwenLM/qwen-code).
+- **Tried:** [Claude Code](https://code.claude.com/docs), [OpenCode](https://opencode.ai), [Antigravity](https://antigravity.google) of Google,
+  [Qwen Code](https://github.com/QwenLM/qwen-code) and [Nunc](https://github.com/Tefahora/Nunc), our own agent, for the model that you want.
 - **Known, not tried yet:** all the others of the official list, such as Codex, GitHub Copilot, Cursor and goose. New ones appear in Semper
   by themselves. Any other command that speaks the protocol can be added in the settings.
 

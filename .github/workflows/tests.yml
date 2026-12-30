@@ -1,6 +1,9 @@
 name: Tests
-# By hand, before a version: `gh workflow run tests.yml`.
+# By itself, and by hand: `gh workflow run tests.yml`.
 on:
+  pull_request:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

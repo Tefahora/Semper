@@ -10,7 +10,6 @@ An idea gets in if it is useful often, saves time, and adds no button that is al
 
 ## On the day it is public
 - On GitHub: private reports of flaws (`SECURITY.md` leads to them), alerts on the libraries, `docs/social.png` as the picture of the page.
-- `tests.yml` starts by itself again, on `pull_request` and on a push to `main`: it is free for a public repository.
 
 ## Known, not done
 - Uninstalling with "delete the data" also removes the separate copies of projects, and leaves the keys in the vault of Windows.
