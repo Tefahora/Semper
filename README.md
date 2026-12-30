@@ -1,34 +1,48 @@
 <p align="center"><img src="app/src-tauri/icons/icon.png" width="96" alt=""></p>
 <h1 align="center">Semper</h1>
 <p align="center"><strong>Models change. Semper stays.</strong><br>
-A desktop control room for AI coding agents. Open source, tied to no provider.</p>
+One window for your AI coding agents. See what they change, undo any line, understand any project.</p>
 <p align="center"><a href="https://github.com/Tefahora/Semper/releases/download/v0.1.14/Semper_0.1.14_x64-setup.exe"><img src="docs/download.svg" height="52" alt="Download for Windows"></a></p>
-<p align="center"><sub>Version 0.1.14, 12 MB, for Windows 11. <a href="#install">How to install it</a> or <a href="https://github.com/Tefahora/Semper/releases">all versions</a></sub></p>
-
-![A conversation, and beside it the lines that the agent changed](docs/changes.webp)
+<p align="center"><sub>Version 0.1.14, 12 MB, for Windows 11. <a href="#install">How to install it</a> or <a href="https://github.com/Tefahora/Semper/releases">all versions</a><br>
+Free and open source. No account, no tracking.</sub></p>
 
 Semper is not one more agent. It is the place from where you drive those you choose, such as Claude Code, OpenCode or Codex: same window,
 same habits, whichever model is the best one this month.
 
-- **Every agent in one place.** More than forty, from the official list of the [Agent Client Protocol](https://agentclientprotocol.com). You see who
-  works and who waits for you. When one reaches its limit, you go on with another.
+## See what changed, and undo it
+
+Every line that an agent changed is there, even when a command changed it. Undo everything, a file or only a few lines, even in a project that
+has no Git history.
+
+![A conversation, and beside it the lines that the agent changed](docs/changes.webp)
+
+## Understand a project
+
+One page says what a project is for, how it is made, how it works and its commands, with diagrams that lead to the code. It can compare two
+projects, and be saved as one file for someone without Semper.
+
+![The page that explains a project: what it is for, and a diagram of its parts](docs/understand.webp)
+
+## Drive all your agents
+
+More than forty, from the official list of the [Agent Client Protocol](https://agentclientprotocol.com). You see who works and who waits for you.
+When one reaches its limit, you go on with another.
+
+![The first page: one agent waits for the user, two others work](docs/agents.webp)
+
 - **Your agents as they are.** Same account, same settings, same memory as outside Semper. Nothing is lost if you go back to them alone.
 - **Several tasks at once.** Each can work on its own copy of the project and its own branch, and an agent can open conversations for the
   parts of a large task.
 - **They ask each other.** Tell one to ask another conversation, in any project and with any agent. You approve the first message,
   and the answer comes back by itself.
-- **You see what changed.** Every line, even when a command changed it. Undo a file or a few lines, even in a project that has no Git history.
-- **It explains a project.** What it is for, how it is made, how it works and its commands, with diagrams that lead to the code. It can compare two
-  projects, and save the page as one file for someone without Semper. In a conversation, an agent can also draw an idea before it is coded.
 - **What is yours goes to all of them.** Instructions, memory, skills and MCP servers are set once. A skill is added with its link, once
   you have read it.
+- **They draw.** An agent can show an idea as a diagram in its answer, before it is coded.
 - **The tools are there.** Files, terminal, web preview, artifacts, and dictation that stays on your computer.
 - **As you like it.** 11 themes, 11 languages, your shortcuts, and panels wherever you want them.
 
-| Home: who works, who waits for you | A project explained |
+| An answer with a diagram | Themes |
 |---|---|
-| ![The first page: one agent waits for the user, two others work](docs/agents.webp) | ![The page that explains a project: what it is for, and a diagram of its parts](docs/understand.webp) |
-| **An answer with a diagram** | **Themes** |
 | ![A diagram drawn by an agent in its answer](docs/diagram.webp) | ![The same window in four themes](docs/themes.webp) |
 | **Connect the agents you want** | **A skill, read before it is added** |
 | ![The list of agents, those of this computer first](docs/connect.webp) | ![A skill found by its link: its text and its files](docs/skills.webp) |
